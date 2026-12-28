@@ -1,10 +1,15 @@
 # HidDeck
 
-![HidDeck Banner](store-assets/feature_banner.jpg)
-
 **HidDeck** is a modern, serverless **Bluetooth HID Keyboard, Mouse, Air Mouse & S Pen Remote** for Android — built with **Jetpack Compose**, **Pure AMOLED (`#000000`)**, **One UI** geometry, and live **System Monet (Material You)** dynamic theming.
 
 No companion server software required — works out of the box with **Windows, Linux (Wayland/X11/Niri/Hyprland), macOS, Android TV, and iPadOS**.
+
+<p align="center">
+  <img src="store-assets/screen_linux.png" width="23%" alt="Linux / Niri Layout" />
+  <img src="store-assets/screen_mouse.png" width="23%" alt="Mouse & Touchpad" />
+  <img src="store-assets/screen_tv.png" width="23%" alt="Android TV Remote" />
+  <img src="store-assets/screen_media.png" width="23%" alt="Media Controls" />
+</p>
 
 ---
 
@@ -20,13 +25,11 @@ No companion server software required — works out of the box with **Windows, L
 - **Quick Settings Tile & Monochrome Monet Icon** — launch and reconnect straight from your notification shade.
 - **6 Languages** — English, Russian, Spanish, Portuguese, Italian, German.
 
-![HidDeck Showcase](store-assets/promo_showcase.jpg)
-
 ---
 
 ## Download
 
-Grab the latest signed APK (~2.5 MB) from the **[Releases](../../releases)** page.
+Grab the latest signed APK (~2.5 MB) from the **[Releases](https://github.com/JeJek204/HidDeck/releases/latest)** page.
 
 Requires **Android 9+ (API 28+)** with Bluetooth HID Device support.
 
