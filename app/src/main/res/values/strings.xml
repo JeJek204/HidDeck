@@ -1,0 +1,91 @@
+<resources>
+    <string name="app_name">HidDeck</string>
+
+    <!-- Connection status -->
+    <string name="status_connected">Connected</string>
+    <string name="status_connecting">Connecting…</string>
+    <string name="status_select_device">Select device</string>
+    <string name="status_bt_off">Bluetooth is off</string>
+    <string name="status_bt_perm">Grant BT permission</string>
+    <string name="status_connect_bt">Connect BT</string>
+
+    <!-- Top bar & banners -->
+    <string name="cd_air_mouse">Air Mouse</string>
+    <string name="cd_keyboard">Keyboard</string>
+    <string name="cd_edit">Edit layout</string>
+    <string name="cd_settings">Settings</string>
+    <string name="cd_layouts">Layouts</string>
+    <string name="air_mouse_active_banner">Air Mouse active — move phone in the air</string>
+    <string name="btn_off">Off</string>
+    <string name="editor_banner_title">Editor: “%1$s” (%2$d×%3$d)</string>
+    <string name="editor_banner_hint">Drag • Tap = edit</string>
+
+    <!-- Touchpad & widgets -->
+    <string name="pad_label_default">Touchpad</string>
+    <string name="pad_state_scroll">Scrolling</string>
+    <string name="pad_state_drag">Dragging (LMB)</string>
+    <string name="pad_state_two_finger">Two-finger scroll</string>
+    <string name="pad_state_spen_hover">S Pen • Hover</string>
+    <string name="pad_state_spen_draw">S Pen • LMB / Draw</string>
+    <string name="pad_state_spen_rmb">S Pen • RMB (button)</string>
+    <string name="pad_hint">Tap: LMB • 2f: scroll/RMB • S Pen: hover / drag</string>
+
+    <!-- Devices sheet -->
+    <string name="devices_title">Bluetooth Devices</string>
+    <string name="btn_grant_bt">Grant Bluetooth permissions</string>
+    <string name="btn_enable_bt">Enable Bluetooth</string>
+    <string name="btn_discoverable">Discoverable (2m)</string>
+    <string name="btn_bt_settings">BT Settings</string>
+    <string name="devices_hint">First time? Pair your phone with PC or Android TV in Bluetooth settings, then tap it below.</string>
+    <string name="devices_empty">No paired devices found</string>
+    <string name="device_connected_sub">Connected • tap to disconnect</string>
+
+    <!-- Settings sheet -->
+    <string name="settings_title">HidDeck Settings</string>
+    <string name="setting_touchpad_sens">Touchpad sensitivity</string>
+    <string name="setting_scroll_speed">Scroll speed</string>
+    <string name="setting_air_mouse_sens">Air Mouse sensitivity</string>
+    <string name="setting_spen_draw">S Pen: touch = LMB + draw/drag</string>
+    <string name="setting_natural_scroll">Natural scrolling</string>
+    <string name="setting_haptics">Haptic feedback</string>
+    <string name="setting_keep_screen">Keep screen awake</string>
+    <string name="setting_auto_reconnect">Auto-reconnect last host</string>
+    <string name="btn_reset_presets">Reset built-in presets</string>
+
+    <!-- Donations -->
+    <string name="donate_title">Support HidDeck</string>
+    <string name="donate_subtitle">100% free &amp; ad-free. Buy the dev a coffee if you love it!</string>
+    <string name="donate_btn_kofi">Ko-fi</string>
+    <string name="donate_btn_boosty">Boosty</string>
+    <string name="donate_btn_github">GitHub</string>
+    <string name="donate_thanks">Thanks for supporting indie dev!</string>
+
+    <!-- Keyboard sheet -->
+    <string name="kb_title">Keyboard (EN / RU)</string>
+    <string name="kb_mode_live">Live typing</string>
+    <string name="kb_mode_batch">Paste / Send</string>
+    <string name="kb_live_placeholder">Type — keys go straight to host…</string>
+    <string name="kb_batch_placeholder">Paste text, URL, or dictate…</string>
+    <string name="kb_sent_prefix">Sent: %1$s</string>
+    <string name="kb_send_text">Send text</string>
+    <string name="kb_hint">Switch host keyboard layout to match your input language.</string>
+
+    <!-- Layout manager & editor -->
+    <string name="layouts_title">Manage Layouts</string>
+    <string name="btn_create_blank">Create blank</string>
+    <string name="btn_import_json">Import JSON</string>
+    <string name="layout_meta">%1$d widgets • grid %2$d×%3$d</string>
+    <string name="btn_add_widget">Widget</string>
+    <string name="btn_grid">Grid</string>
+    <string name="btn_done">Done</string>
+    <string name="btn_configure">Configure</string>
+    <string name="btn_save">Save</string>
+    <string name="btn_cancel">Cancel</string>
+    <string name="dialog_add_widget">Add Widget</string>
+    <string name="widget_opt_button">Button / Hotkey / Macro</string>
+    <string name="widget_opt_touchpad">Touchpad (mouse + edge scroll)</string>
+    <string name="widget_opt_dpad">D-Pad + OK</string>
+    <string name="widget_opt_scroll">Standalone scroll strip</string>
+    <string name="widget_opt_keyboard">Keyboard trigger button</string>
+    <string name="tile_subtitle_idle">Remote / Mouse</string>
+</resources>

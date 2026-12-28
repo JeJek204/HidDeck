@@ -1,0 +1,83 @@
+<resources>
+    <string name="app_name">HidDeck</string>
+
+    <string name="status_connected">Conectado</string>
+    <string name="status_connecting">Conectando…</string>
+    <string name="status_select_device">Elegir dispositivo</string>
+    <string name="status_bt_off">Bluetooth apagado</string>
+    <string name="status_bt_perm">Dar permiso BT</string>
+    <string name="status_connect_bt">Conectar BT</string>
+
+    <string name="cd_air_mouse">Air Mouse</string>
+    <string name="cd_keyboard">Teclado</string>
+    <string name="cd_edit">Editar diseño</string>
+    <string name="cd_settings">Ajustes</string>
+    <string name="cd_layouts">Diseños</string>
+    <string name="air_mouse_active_banner">Air Mouse activo — mueve el móvil en el aire</string>
+    <string name="btn_off">Apagar</string>
+    <string name="editor_banner_title">Editor: «%1$s» (%2$d×%3$d)</string>
+    <string name="editor_banner_hint">Arrastra • Toca = editar</string>
+
+    <string name="pad_label_default">Touchpad</string>
+    <string name="pad_state_scroll">Desplazando</string>
+    <string name="pad_state_drag">Arrastrando (Clic izq.)</string>
+    <string name="pad_state_two_finger">Scroll con dos dedos</string>
+    <string name="pad_state_spen_hover">S Pen • Flotando</string>
+    <string name="pad_state_spen_draw">S Pen • Clic / Dibujar</string>
+    <string name="pad_state_spen_rmb">S Pen • Clic der.</string>
+    <string name="pad_hint">Toque: Clic • 2d: scroll/der. • S Pen: hover / drag</string>
+
+    <string name="devices_title">Dispositivos Bluetooth</string>
+    <string name="btn_grant_bt">Conceder permisos Bluetooth</string>
+    <string name="btn_enable_bt">Activar Bluetooth</string>
+    <string name="btn_discoverable">Visible (2m)</string>
+    <string name="btn_bt_settings">Ajustes BT</string>
+    <string name="devices_hint">Empareja tu teléfono con tu PC o Android TV en los ajustes de Bluetooth y tócalo abajo.</string>
+    <string name="devices_empty">No hay dispositivos emparejados</string>
+    <string name="device_connected_sub">Conectado • toca para desconectar</string>
+
+    <string name="settings_title">Ajustes de HidDeck</string>
+    <string name="setting_touchpad_sens">Sensibilidad del touchpad</string>
+    <string name="setting_scroll_speed">Velocidad de scroll</string>
+    <string name="setting_air_mouse_sens">Sensibilidad de Air Mouse</string>
+    <string name="setting_spen_draw">S Pen: toque = clic + arrastrar</string>
+    <string name="setting_natural_scroll">Desplazamiento natural</string>
+    <string name="setting_haptics">Vibración háptica</string>
+    <string name="setting_keep_screen">Mantener pantalla encendida</string>
+    <string name="setting_auto_reconnect">Reconectar último dispositivo</string>
+    <string name="btn_reset_presets">Restablecer diseños base</string>
+
+    <string name="donate_title">Apoyar a HidDeck</string>
+    <string name="donate_subtitle">100% gratis y sin anuncios. ¡Invita un café al dev si te mola!</string>
+    <string name="donate_btn_kofi">Ko-fi</string>
+    <string name="donate_btn_boosty">Boosty</string>
+    <string name="donate_btn_github">GitHub</string>
+    <string name="donate_thanks">¡Gracias por apoyar!</string>
+
+    <string name="kb_title">Teclado (EN / RU)</string>
+    <string name="kb_mode_live">En vivo</string>
+    <string name="kb_mode_batch">Pegar / Enviar</string>
+    <string name="kb_live_placeholder">Escribe — se envía al instante…</string>
+    <string name="kb_batch_placeholder">Pega texto, enlace o dicta…</string>
+    <string name="kb_sent_prefix">Enviado: %1$s</string>
+    <string name="kb_send_text">Enviar texto</string>
+    <string name="kb_hint">Cambia el idioma del teclado en el PC/TV para que coincida.</string>
+
+    <string name="layouts_title">Gestionar diseños</string>
+    <string name="btn_create_blank">Crear vacío</string>
+    <string name="btn_import_json">Importar JSON</string>
+    <string name="layout_meta">%1$d widgets • rejilla %2$d×%3$d</string>
+    <string name="btn_add_widget">Widget</string>
+    <string name="btn_grid">Rejilla</string>
+    <string name="btn_done">Listo</string>
+    <string name="btn_configure">Configurar</string>
+    <string name="btn_save">Guardar</string>
+    <string name="btn_cancel">Cancelar</string>
+    <string name="dialog_add_widget">Añadir widget</string>
+    <string name="widget_opt_button">Botón / Atajo / Macro</string>
+    <string name="widget_opt_touchpad">Touchpad (ratón + scroll lateral)</string>
+    <string name="widget_opt_dpad">Cruceta D-Pad + OK</string>
+    <string name="widget_opt_scroll">Barra de scroll</string>
+    <string name="widget_opt_keyboard">Botón de teclado</string>
+    <string name="tile_subtitle_idle">Mando / Ratón</string>
+</resources>

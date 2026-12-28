@@ -1,0 +1,13 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <!-- Minimalist cursor + wireless dot matching the app icon -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M6,3.5 C6,2.7 6.9,2.3 7.5,2.9 L18.5,12.8 C19.1,13.4 18.7,14.4 17.9,14.4 L12.9,14.4 L15.5,19.4 C15.8,19.9 15.6,20.5 15.1,20.8 L13.4,21.6 C12.9,21.9 12.3,21.7 12,21.2 L9.5,16.3 L7.1,18.7 C6.6,19.2 6,18.8 6,18.1 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M18.2,6.2 m-1.9,0 a1.9,1.9 0 1,0 3.8,0 a1.9,1.9 0 1,0 -3.8,0" />
+</vector>

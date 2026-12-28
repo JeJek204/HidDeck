@@ -1,0 +1,91 @@
+<resources>
+    <string name="app_name">HidDeck</string>
+
+    <!-- Connection status -->
+    <string name="status_connected">Подключено</string>
+    <string name="status_connecting">Подключаюсь…</string>
+    <string name="status_select_device">Выбрать устройство</string>
+    <string name="status_bt_off">Bluetooth выкл</string>
+    <string name="status_bt_perm">Выдать права BT</string>
+    <string name="status_connect_bt">Подключить BT</string>
+
+    <!-- Top bar & banners -->
+    <string name="cd_air_mouse">Аэромышь</string>
+    <string name="cd_keyboard">Клавиатура</string>
+    <string name="cd_edit">Редактировать</string>
+    <string name="cd_settings">Настройки</string>
+    <string name="cd_layouts">Лейауты</string>
+    <string name="air_mouse_active_banner">Аэромышь активна — води телефоном в воздухе</string>
+    <string name="btn_off">Выкл</string>
+    <string name="editor_banner_title">Редактор: «%1$s» (%2$d×%3$d)</string>
+    <string name="editor_banner_hint">Тяни • Тап = опции</string>
+
+    <!-- Touchpad & widgets -->
+    <string name="pad_label_default">Тачпад</string>
+    <string name="pad_state_scroll">Скролл</string>
+    <string name="pad_state_drag">Перетаскивание (ЛКМ)</string>
+    <string name="pad_state_two_finger">Скролл двумя пальцами</string>
+    <string name="pad_state_spen_hover">S Pen • Наведение</string>
+    <string name="pad_state_spen_draw">S Pen • ЛКМ / Рисование</string>
+    <string name="pad_state_spen_rmb">S Pen • ПКМ (кнопка пера)</string>
+    <string name="pad_hint">Тап: ЛКМ • 2п: скролл/ПКМ • S Pen: hover / драг</string>
+
+    <!-- Devices sheet -->
+    <string name="devices_title">Bluetooth устройства</string>
+    <string name="btn_grant_bt">Выдать разрешения Bluetooth</string>
+    <string name="btn_enable_bt">Включить Bluetooth</string>
+    <string name="btn_discoverable">Видимость (2м)</string>
+    <string name="btn_bt_settings">Настройки BT</string>
+    <string name="devices_hint">Для первого подключения: спарь телефон с ПК или ТВ-приставкой в настройках Bluetooth, затем тапни по устройству ниже.</string>
+    <string name="devices_empty">Нет сопряжённых устройств</string>
+    <string name="device_connected_sub">Подключено • тапни, чтобы отключить</string>
+
+    <!-- Settings sheet -->
+    <string name="settings_title">Настройки HidDeck</string>
+    <string name="setting_touchpad_sens">Чувствительность тачпада</string>
+    <string name="setting_scroll_speed">Скорость скролла</string>
+    <string name="setting_air_mouse_sens">Чувствительность аэромыши</string>
+    <string name="setting_spen_draw">S Pen: касание = ЛКМ + рисование/драг</string>
+    <string name="setting_natural_scroll">Натуральный скролл</string>
+    <string name="setting_haptics">Виброотклик (Haptics)</string>
+    <string name="setting_keep_screen">Не гасить экран</string>
+    <string name="setting_auto_reconnect">Автоподключение к последнему хосту</string>
+    <string name="btn_reset_presets">Сбросить встроенные пресеты</string>
+
+    <!-- Donations -->
+    <string name="donate_title">Поддержать HidDeck</string>
+    <string name="donate_subtitle">Бесплатно и без рекламы. Угости автора кофе, если зашло!</string>
+    <string name="donate_btn_kofi">Ko-fi</string>
+    <string name="donate_btn_boosty">Boosty</string>
+    <string name="donate_btn_github">GitHub</string>
+    <string name="donate_thanks">Спасибо за поддержку!</string>
+
+    <!-- Keyboard sheet -->
+    <string name="kb_title">Клавиатура (EN / RU)</string>
+    <string name="kb_mode_live">Живой ввод</string>
+    <string name="kb_mode_batch">Вставить / Отправить</string>
+    <string name="kb_live_placeholder">Печатай — символы летят сразу на хост…</string>
+    <string name="kb_batch_placeholder">Вставь текст, ссылку или надиктуй голосом…</string>
+    <string name="kb_sent_prefix">Отправлено: %1$s</string>
+    <string name="kb_send_text">Отправить текст</string>
+    <string name="kb_hint">Поддерживается EN и RU (переключи раскладку на ПК/ТВ под язык ввода).</string>
+
+    <!-- Layout manager & editor -->
+    <string name="layouts_title">Управление лейаутами</string>
+    <string name="btn_create_blank">Создать пустой</string>
+    <string name="btn_import_json">Импорт JSON</string>
+    <string name="layout_meta">%1$d виджетов • сетка %2$d×%3$d</string>
+    <string name="btn_add_widget">Виджет</string>
+    <string name="btn_grid">Сетка</string>
+    <string name="btn_done">Готово</string>
+    <string name="btn_configure">Настроить</string>
+    <string name="btn_save">Сохранить</string>
+    <string name="btn_cancel">Отмена</string>
+    <string name="dialog_add_widget">Добавить виджет</string>
+    <string name="widget_opt_button">Кнопка / Хоткей / Макрос</string>
+    <string name="widget_opt_touchpad">Тачпад (мышь + скролл справа)</string>
+    <string name="widget_opt_dpad">Крестовина D-Pad + OK</string>
+    <string name="widget_opt_scroll">Отдельная полоса скролла</string>
+    <string name="widget_opt_keyboard">Кнопка вызова клавиатуры</string>
+    <string name="tile_subtitle_idle">Пульт / Мышь</string>
+</resources>
